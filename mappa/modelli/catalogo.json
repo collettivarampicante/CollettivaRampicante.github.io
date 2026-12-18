@@ -1,0 +1,152 @@
+[
+  {
+    "id": "tiglio",
+    "nome": "Tiglio",
+    "file": "tiglio.glb"
+  },
+  {
+    "id": "old-olive-tree",
+    "nome": "Old olive tree",
+    "file": "old-olive-tree.glb"
+  },
+  {
+    "id": "platano",
+    "nome": "Platano",
+    "file": "platano.glb"
+  },
+  {
+    "id": "abete",
+    "nome": "Abete",
+    "file": "abete.glb"
+  },
+  {
+    "id": "cedro",
+    "nome": "Cedro",
+    "file": "cedro.glb"
+  },
+  {
+    "id": "cipresso",
+    "nome": "Cipresso",
+    "file": "cipresso.glb"
+  },
+  {
+    "id": "pero",
+    "nome": "Pero",
+    "file": "pero.glb"
+  },
+  {
+    "id": "pino",
+    "nome": "Pino",
+    "file": "pino.glb"
+  },
+  {
+    "id": "pioppo",
+    "nome": "Pioppo",
+    "file": "pioppo.glb"
+  },
+  {
+    "id": "platano-2",
+    "nome": "Platano",
+    "file": "platano-2.glb"
+  },
+  {
+    "id": "salice",
+    "nome": "Salice",
+    "file": "salice.glb"
+  },
+  {
+    "id": "papavero",
+    "nome": "Papavero",
+    "file": "papavero.glb"
+  },
+  {
+    "id": "sambuco",
+    "nome": "Sambuco",
+    "file": "sambuco.glb"
+  },
+  {
+    "id": "rosa-selvatica",
+    "nome": "Rosa selvatica",
+    "file": "rosa-selvatica.glb"
+  },
+  {
+    "id": "ginkgo",
+    "nome": "Ginkgo",
+    "file": "ginkgo.glb"
+  },
+  {
+    "id": "tarassaco",
+    "nome": "Tarassaco",
+    "file": "tarassaco.glb"
+  },
+  {
+    "id": "tasso-barbasso",
+    "nome": "Tasso barbasso",
+    "file": "tasso-barbasso.glb"
+  },
+  {
+    "id": "romice",
+    "nome": "Romice",
+    "file": "romice.glb"
+  },
+  {
+    "id": "geranio-minore",
+    "nome": "Geranio minore",
+    "file": "geranio-minore.glb"
+  },
+  {
+    "id": "robinia",
+    "nome": "Robinia",
+    "file": "robinia.glb"
+  },
+  {
+    "id": "mentuccia",
+    "nome": "Mentuccia",
+    "file": "mentuccia.glb"
+  },
+  {
+    "id": "edera",
+    "nome": "Edera",
+    "file": "edera.glb"
+  },
+  {
+    "id": "ailanto",
+    "nome": "Ailanto",
+    "file": "ailanto.glb"
+  },
+  {
+    "id": "loglio-comune",
+    "nome": "Loglio comune",
+    "file": "loglio-comune.glb"
+  },
+  {
+    "id": "piantaggine",
+    "nome": "Piantaggine",
+    "file": "piantaggine.glb"
+  },
+  {
+    "id": "pino-marittimo",
+    "nome": "Pino marittimo",
+    "file": "pino-marittimo.glb"
+  },
+  {
+    "id": "mora-selvatica",
+    "nome": "Mora selvatica",
+    "file": "mora-selvatica.glb"
+  },
+  {
+    "id": "gelso",
+    "nome": "Gelso",
+    "file": "gelso.glb"
+  },
+  {
+    "id": "forasacco",
+    "nome": "Forasacco",
+    "file": "forasacco.glb"
+  },
+  {
+    "id": "borsa-di-pastore",
+    "nome": "Borsa del pastore",
+    "file": "borsa-di-pastore.glb"
+  }
+]

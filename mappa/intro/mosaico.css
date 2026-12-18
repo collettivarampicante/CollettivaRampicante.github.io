@@ -1,0 +1,82 @@
+/* =============================================================================
+   MOSAICO TALEE SEMI — schermata d'ingresso
+   Griglia a tutto schermo senza fughe: ogni foto è stesa sull'intero schermo e
+   ogni cella ne mostra un frammento; il cursore ricompone le foto cella dopo cella.
+   Il pannello con titolo e ENTRA è anch'esso un frammento della griglia.
+
+   I colori riprendono le variabili della mappa (--paper, --ink, --leaf…) se la
+   pagina le definisce; altrimenti usano gli stessi valori come ripiego.
+   ============================================================================= */
+
+.mt-velo {
+    --mt-paper: var(--paper, #F2E8CF);
+    --mt-field: #DCD2B2;
+    --mt-ink: var(--ink, #22301c);
+    --mt-ink-soft: var(--ink-soft, #4a5c40);
+    --mt-leaf: var(--leaf, #6A994E);
+    --mt-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+    --mt-text: 'Courier Prime', 'Courier New', Courier, monospace;
+    --mt-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+    position: fixed; inset: 0; z-index: 4000;
+    background: var(--mt-field);
+    touch-action: none; user-select: none; -webkit-user-select: none;
+}
+.mt-velo.mt-in-uscita { background: transparent; }
+.mt-velo.mt-chiuso { visibility: hidden; pointer-events: none; }
+
+.mt-mosaico { position: absolute; inset: 0; }
+.mt-cella { position: absolute; overflow: hidden; background: var(--mt-field); }
+.mt-strato { position: absolute; inset: 0; background-repeat: no-repeat; }
+.mt-velo.mt-grigio .mt-strato { filter: grayscale(1) contrast(1.05); }
+
+/* ---------- pannello ---------- */
+.mt-pannello {
+    position: absolute; left: 0; bottom: 0; z-index: 3; box-sizing: border-box;
+    width: 480px; max-width: 100%;
+    background: var(--mt-paper); color: var(--mt-ink); font-family: var(--mt-text);
+    padding-block: clamp(24px, 3vw, 40px);
+    padding-left: max(clamp(24px, 3vw, 40px), env(safe-area-inset-left, 0px));
+    padding-right: clamp(24px, 3vw, 40px);
+    padding-bottom: max(clamp(24px, 3vw, 40px), env(safe-area-inset-bottom, 0px));
+    display: flex; flex-direction: column; justify-content: space-between; gap: 28px;
+    user-select: text; -webkit-user-select: text; text-align: left;
+}
+.mt-pannello h1 {
+    margin: 0; font-family: var(--mt-display); font-optical-sizing: auto; font-weight: 600;
+    font-size: var(--mt-h1, clamp(64px, 9vw, 116px)); line-height: 0.86; letter-spacing: -0.015em;
+    color: var(--mt-ink);
+}
+.mt-pannello h1 span { display: block; }
+.mt-testa, .mt-piede { display: flex; flex-direction: column; gap: 18px; }
+.mt-motto { margin: 0; font-size: 15px; letter-spacing: 0.32em; text-transform: uppercase; color: var(--mt-leaf); font-weight: 700; }
+.mt-luogo { margin: 0; font-size: 14px; color: var(--mt-ink-soft); }
+.mt-descr { margin: 0; font-size: 16px; line-height: 1.55; max-width: 38ch; }
+.mt-didascalia { margin: 0; min-height: 3.1em; font-size: 14px; line-height: 1.45; color: var(--mt-ink-soft); transition: opacity 180ms ease; }
+.mt-didascalia em { font-family: var(--mt-display); font-style: italic; font-size: 17px; color: var(--mt-ink); display: block; }
+.mt-didascalia.mt-cambia { opacity: 0; }
+.mt-azioni { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.mt-suggerimento { margin: 0; font-size: 13px; color: var(--mt-ink-soft); }
+
+.mt-entra {
+    font-family: var(--mt-text); font-weight: 700; font-size: 15px; letter-spacing: 0.14em;
+    background: var(--mt-ink); color: var(--mt-paper); border: 0; border-radius: 999px;
+    padding: 17px 40px; margin: 0; cursor: pointer; box-shadow: none;
+    transition: transform 140ms var(--mt-ease-out), background-color 180ms ease;
+}
+.mt-entra:active { transform: scale(0.97); }
+.mt-entra:focus-visible { outline: 3px solid var(--mt-leaf); outline-offset: 3px; }
+@media (hover: hover) and (pointer: fine) { .mt-entra:hover { background: #33472a; transform: none; } }
+
+/* tablet e telefono: pannello a tutta larghezza, titolo su una riga */
+.mt-pannello.mt-compatto { gap: 16px; }
+.mt-pannello.mt-compatto h1 span { display: inline; }
+.mt-pannello.mt-compatto h1 span + span::before { content: ' '; }
+.mt-pannello.mt-compatto .mt-testa,
+.mt-pannello.mt-compatto .mt-piede { gap: 12px; }
+.mt-pannello.mt-compatto .mt-descr { font-size: 15px; }
+.mt-pannello.mt-compatto .mt-didascalia { min-height: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+    .mt-didascalia, .mt-entra { transition: none; }
+}
