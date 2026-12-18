@@ -38,6 +38,12 @@
         if (TALEE.STUDIO) await TALEE.cartella.prepara();
         else caricaProgetto();
 
+        // Aperta dall'anteprima del sito (indirizzo con ?mappa): niente intro, si entra subito nella mappa.
+        if (!TALEE.STUDIO && new URLSearchParams(location.search).has('mappa')) {
+            TALEE.mappaCitta.entra();
+            return;
+        }
+
         const intro = TALEE.intro.mostra();
         const collegata = () => TALEE.cartella.stato() === 'collegata';
 

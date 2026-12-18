@@ -15,10 +15,10 @@
             </a>
             <div class="nav-menu">
                 <a href="../index.html" class="nav-link">Home</a>
-                <a href="chi-siamo.html" class="nav-link active">Chi Siamo</a>
+                <a href="chi-siamo.html" class="nav-link">Chi Siamo</a>
                 <a href="laboratori.html" class="nav-link">Laboratori</a>
                 <a href="galleria.html" class="nav-link">Galleria</a>
-                <a href="mappa.html" class="nav-link">Mappa</a>
+                <a href="mappa.html" class="nav-link active">Mappa</a>
             </div>
             <div class="nav-toggle"><span></span><span></span><span></span></div>
         </div>
@@ -26,30 +26,24 @@
 
     <section class="page-header" style="background: linear-gradient(135deg, #7BC043 0%, #9B59B6 100%);">
         <h1>Mappa Interattiva del Progetto</h1>
-        <p>Scopri dove si svolgeranno i nostri laboratori a Bologna</p>
     </section>
 
     <main class="container">
         <section class="content-section">
             <h2>Laboratori e Spazi del Progetto</h2>
-            <p>TALEE SEMI è l'archivio 3D del patrimonio arboreo del quartiere Fossolo-Due Madonne a Bologna: alberi, edifici e aree verdi, con le memorie raccolte dalla comunità. Esplora la mappa qui sotto, oppure aprila a schermo intero.</p>
+            <p>TALEE SEMI è l'archivio 3D del patrimonio arboreo del quartiere Fossolo-Due Madonne a Bologna: alberi, edifici e aree verdi, con le memorie raccolte dalla comunità. Premi il pulsante VISUALIZZA LA MAPPA qui sotto: la mappa si apre a schermo intero in una nuova scheda.</p>
             
-            <!-- MAPPA TALEE SEMI (cartella ../mappa/ con index.html, contributi.geojson, dati/, MEDIA/) -->
-            <div style="margin: 30px 0 12px; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+            <!-- MAPPA TALEE SEMI: anteprima (mappa/anteprima.html). Il pulsante VISUALIZZA LA MAPPA apre mappa/index.html in una nuova scheda. -->
+            <div style="margin: 30px 0 30px; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
                 <iframe
-                    src="../mappa/index.html"
-                    title="Mappa TALEE SEMI - alberi e memorie di Fossolo e Due Madonne"
-                    style="width: 100%; height: 75vh; min-height: 520px; max-height: 900px; border: none; display: block;"
-                    allow="fullscreen; geolocation"
+                    src="../mappa/anteprima.html"
+                    title="Mappa TALEE SEMI - alberi e memorie di Fossolo e Due Madonne: premi VISUALIZZA LA MAPPA per aprirla"
+                    style="width: 100%; height: clamp(780px, 90vh, 940px); border: none; display: block;"
+                    allow="fullscreen"
                     allowfullscreen=""
                     loading="lazy">
                 </iframe>
             </div>
-            <p style="text-align: center; margin: 0 0 30px;">
-                <a href="../mappa/index.html" style="color: #9B59B6; font-weight: 600; text-decoration: none;">
-                    <i class="fas fa-expand"></i> Apri la mappa a schermo intero
-                </a>
-            </p>
 
             <div style="margin-top: 40px; padding: 30px; background: #f8f9fa; border-radius: 8px; border-left: 4px solid #7BC043;">
                 <h3 style="color: #7BC043; margin-top: 0;">📍 Punti Principali</h3>
